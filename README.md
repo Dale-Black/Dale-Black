@@ -18,3 +18,6 @@ I am a Ph.D. student studying physics at the University of California, Irvine, w
 - [MolloiLab/DistanceTransforms.jl](https://github.com/MolloiLab/DistanceTransforms.jl) - Efficient distance transform operations on arrays w/ GPU support
 - [MolloiLab/Losers.jl](https://github.com/MolloiLab/Losers.jl) - Comprehensive library for loss functions
 - [MolloiLab/ComputerVisionMetrics.jl](https://github.com/MolloiLab/ComputerVisionMetrics.jl) - Metrics suite for evaluating computer vision models
+
+## GitHub Statistics
+[![Dale's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dale-Black)](https://github.com/Dale-Black/github-readme-stats)
