@@ -4,7 +4,7 @@ Physics Ph.D. candidate at UC Irvine · Quantitative CT & Scientific Software in
 
 [Website](https://dale-black.github.io) · [Google Scholar](https://scholar.google.com/citations?user=rRdgNgQAAAAJ&hl=en) · [GroupTherapyOrg](https://github.com/GroupTherapyOrg) · [MolloiLab](https://github.com/MolloiLab)
 
-## The Stack
+## Highlighted Software
 
 <table>
   <thead>
